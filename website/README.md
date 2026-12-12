@@ -10,15 +10,15 @@
 - in case of any issues please report to devops team instead of changing :D
 - Please note that this will prevent some of juicy functions like SPA from functioning
 ## Views
-- Main page - Jaś
-- Listing all rooms - Monika
-- Layout of the floor for booking the room - Jaś
-- User profile (user data, user reservations) - Monika
-- Login - Monika
+- [x] Main page - Jaś
+- [x] Listing all rooms - Monika
+- [ ] Layout of the floor for booking the room - Jaś
+- [ ] User profile (user data, user reservations) - Monika
+- [ ] Login - Monika
 
 ## Components
-- Header (Logo on the left, login/user description on the right)
-- Footer (App name, Authors, UJ data)
-- Room booking calendar
-- Cancel reservation
+- [x] Header (Logo on the left, login/user description on the right)
+- [ ] Footer (App name, Authors, UJ data)
+- [ ] Room booking calendar
+- [ ] Cancel reservation
 
