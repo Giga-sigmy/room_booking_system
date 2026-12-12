@@ -1,13 +1,28 @@
+
+import Link from "next/link";
+import LoginForm from "@/components/auth/LoginForm";
+
 export default function LoginPage() {
   return (
-    <main className="mx-auto max-w-4xl p-8">
-      <h1 className="mb-4 text-3xl font-bold">
-        Login
-      </h1>
+    <main>
+      <div className="auth-container">
+        <div className="card">
+          <h1 className="page-title">Login</h1>
 
-      <p className="text-gray-600">
-        Sign in to manage your room reservations.
-      </p>
+          <p className="page-description">
+            Sign in to manage your room reservations.
+          </p>
+
+          <LoginForm />
+
+          <p className="auth-footer">
+            Don&apos;t have an account?{" "}
+            <Link className="text-link" href="/register">
+              Register
+            </Link>
+          </p>
+        </div>
+      </div>
     </main>
   );
 }
